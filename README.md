@@ -1,7 +1,6 @@
-
 <div align="center" id="top">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF87,100:60EFFF&height=180&section=header&text=Garvit%20Ghai&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Building%20Systems%20That%20Scale&descAlignY=60&animation=fadeIn" width="100%" />
+  <img src="./assets/hero.svg" width="100%" alt="Garvit Ghai. Building Systems That Scale." />
 
   <h3>Software Engineer | Full-Stack & AI-Native Developer</h3>
 
@@ -30,7 +29,7 @@
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 👨‍💻 ABOUT ME
 
@@ -64,7 +63,7 @@ currently_interested_in:
 | Real-Time Systems | Collaborative applications using WebSockets and Socket.IO |
 | AI-Native Development | Intelligent applications integrating AI models and APIs |
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🛠️ TECH STACK
 
@@ -86,13 +85,19 @@ currently_interested_in:
 
 **Also familiar with:** Cursor, GitHub Copilot, Claude, CI/CD, Socket.IO, REST APIs, JWT, OAuth.
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 FEATURED PROJECTS
 
 ### 1. CodeCollab — Real-Time Collaborative Cloud IDE
 
 A collaborative cloud-based coding environment designed for real-time teamwork.
+
+<p align="center">
+  <a href="https://collaborative-ide-six.vercel.app/">
+    <img src="./assets/codecollab.svg" width="100%" alt="CodeCollab: two people typing in the same file at the same time, with a Run button that executes the code in a Docker sandbox." />
+  </a>
+</p>
 
 - Built real-time code synchronization with sub-150ms WebSocket sync.
 - Integrated Docker-based isolated code execution for JavaScript, Python, C++ and Java.
@@ -105,6 +110,12 @@ A collaborative cloud-based coding environment designed for real-time teamwork.
 
 An AI-powered career assistant that helps users evaluate and improve resumes.
 
+<p align="center">
+  <a href="https://github.com/Neetworm/ElevateUplus">
+    <img src="./assets/elevateu.svg" width="100%" alt="ElevateU+: a resume is scanned, analysed by AI, and comes out with a score." />
+  </a>
+</p>
+
 - Built a full-stack application using React, Node.js and Express.
 - Integrated AI-powered resume analysis and scoring.
 - Used MySQL with indexed queries for efficient data retrieval.
@@ -112,7 +123,7 @@ An AI-powered career assistant that helps users evaluate and improve resumes.
 
 [📂 Source Code](https://github.com/Neetworm/ElevateUplus)
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 💼 EXPERIENCE
 
@@ -125,7 +136,7 @@ An AI-powered career assistant that helps users evaluate and improve resumes.
 - Worked on query optimization and application performance.
 - Collaborated in an Agile development environment.
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <!--
 ## 🏆 GITHUB TROPHIES
@@ -147,7 +158,7 @@ An AI-powered career assistant that helps users evaluate and improve resumes.
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📊 GITHUB ANALYTICS
 
@@ -169,7 +180,12 @@ An AI-powered career assistant that helps users evaluate and improve resumes.
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!--
+CONTRIBUTION ACTIVITY is parked here because the public graph service behind it is
+switched off right now: it answers "402 Payment required", so the picture shows as broken.
+When the service is back, move this block out of the comment.
 
 ## 📈 CONTRIBUTION ACTIVITY
 
@@ -179,7 +195,8 @@ An AI-powered career assistant that helps users evaluate and improve resumes.
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
+-->
 
 ## 🐍 CONTRIBUTION SNAKE
 
@@ -189,13 +206,13 @@ An AI-powered career assistant that helps users evaluate and improve resumes.
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
-### 💡 ENGINEERED FOR SPEED. BUILT TO SCALE.
+<img src="./assets/footer.svg" width="100%" alt="Engineered for speed. Built to scale. Let's connect and build something great." />
 
-**Let's connect and build something great.**
+<br/><br/>
 
 <a href="#top">
   <img src="https://img.shields.io/badge/⬆️%20BACK%20TO%20TOP-00FF87?style=for-the-badge&logoColor=black" />
